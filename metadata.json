@@ -1,0 +1,8 @@
+{
+  "name": "供应链物流配送WebApp实验室",
+  "description": "面向现代物流运输与配送管理的交互式VRP路径规划、车辆调度与协同优化实验平台",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
